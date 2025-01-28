@@ -87,3 +87,99 @@ Test provjerava funkcionalnost brisanja pjesme putem administratorskog sučelja.
 
 ![AdminBrisanjePjsme4](https://github.com/user-attachments/assets/4a5dda15-a90b-4e21-b7ca-8bc56b0f70e9)
 
+### 5. Test sustava: Prolaz ankete bez muzike
+
+#### **Opis**
+Test provjerava anketu bez odabira muzike, osiguravajući ispravan tijek kroz sustav.
+
+#### **Koraci ispitivanja:**
+1. Otvoriti URL `http://localhost:3000/`.
+2. Postaviti veličinu prozora na `1710x947`.
+3. Kliknuti na gumb **Zapocni**.
+4. Kliknuti na gumb **Next**.
+5. Prelaskom miša provjeriti interakciju s gumbom **Next**.
+6. Napustiti gumb **Next** mišem.
+7. Kliknuti na polje za unos **dob**.
+8. Unijeti dob: `34`.
+9. Kliknuti na opciju **Muško**.
+10. Kliknuti na gumb **Next**.
+11. Kliknuti na opciju **Calm**.
+12. Povući i otpustiti klizač za osjećaje na vrijednost `4`.
+13. Kliknuti na klizač.
+14. Kliknuti na gumb **Next**.
+15. Kliknuti na opciju **Motivated**.
+16. Kliknuti na gumb **Next**.
+17. Provjeriti interakciju s gumbom **Next** mišem.
+18. Kliknuti na opciju **Sad**.
+19. Povući i otpustiti klizač za osjećaje na vrijednost `4`.
+20. Kliknuti na klizač.
+21. Kliknuti na gumb **Next**.
+22. Kliknuti na bijelu opciju (druga po redu).
+23. Kliknuti na gumb **Next**.
+
+#### **Rezultat**
+- Sustav uspješno dovršava cijelu anketu bez odabira muzike.
+
+![image](https://github.com/user-attachments/assets/89cf8bad-593d-4346-9be4-5baa57744bd2)
+
+
+---
+
+### Test sustava: Pokusaj prolaza do muzike bez odabira osjećaja
+
+#### **Opis**
+Test provjerava pokušaj prolaska kroz sustav do slušanja muzike bez odabira osjećaja.
+
+#### **Koraci ispitivanja:**
+1. Otvoriti URL `http://localhost:3000/`.
+2. Postaviti veličinu prozora na `1710x947`.
+3. Kliknuti na gumb **Zapocni**.
+4. Kliknuti na gumb **Next**.
+5. Prelaskom miša provjeriti interakciju s gumbom **Next**.
+6. Napustiti gumb **Next** mišem.
+7. Kliknuti na polje za unos **dob**.
+8. Unijeti dob: `34`.
+9. Kliknuti na opciju **Žensko**.
+10. Kliknuti na gumb **Next**.
+11. Provjeriti interakciju s gumbom **Next** mišem.
+12. Kliknuti na gumb **Next**.
+13. Kliknuti na sliku pozadine.
+14. Dvaput kliknuti na sliku pozadine.
+15. Kliknuti na sljedeći obrazac.
+
+#### **Rezultat**
+- Sustav uspješno prelazi korake bez odabira osjećaja do slušanja muzike.
+
+![image](https://github.com/user-attachments/assets/dc830a1f-9829-41e7-93b7-8c2073804161)
+
+### Test sustava: Prolazak kroz anketu 
+
+#### **Opis**
+Test provjerava tijek kroz anketu do odabira pjesme i slušanja muzike.
+
+#### **Koraci ispitivanja:**
+1. Otvoriti URL `http://localhost:3000/`.
+2. Postaviti veličinu prozora na `1710x947`.
+3. Kliknuti na gumb **Zapocni**.
+4. Kliknuti na gumb **Next**.
+5. Kliknuti na polje za unos **dob**.
+6. Unijeti dob: `34`.
+7. Kliknuti na opciju **Muško**.
+8. Kliknuti na gumb **Next**.
+9. Kliknuti na opciju **Calm**.
+10. Postaviti klizač na vrijednost `4`.
+11. Kliknuti na klizač.
+12. Kliknuti na gumb **Next**.
+13. Kliknuti na okvir s opcijama.
+14. Kliknuti na opciju **Happy**.
+15. Kliknuti na gumb za reprodukciju pjesme.
+16. Kliknuti na gumb **Next**.
+
+#### **Rezultat**
+- Sustav omogućava slušanje pjesme nakon prolaska ankete.
+
+![image](https://github.com/user-attachments/assets/b8662b43-de89-460d-b305-02a2e20dd036)
+
+
+
+
